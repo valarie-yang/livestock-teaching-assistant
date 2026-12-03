@@ -6,6 +6,12 @@ An AI-assisted, teacher-side prototype for turning a teaching-case image into an
 
 **Current artifact:** The teacher authoring workflow is a local prototype. A student practice page is deployed separately, but the teacher's local question bank is not connected to it. This repository is a public-safe portfolio case; it does not contain the private product source.
 
+## Engineering review
+
+- Input/output contract: authorized case image plus optional learning focus → model-produced question, answer and explanation → editable draft.
+- State and storage boundary: teacher review precedes saving to browser-local storage; the separate student page is not connected.
+- Verification focus: configured API/error paths, draft edit/approval, local persistence and review quality. No server-side synchronization or measured adoption is claimed.
+
 ## Product hypothesis
 
 Teachers who already have teaching-case images may need to manually turn each image into a question, answer, and explanation before adding it to a practice bank. This is a product hypothesis, not a finding from user interviews or a measured classroom study.
